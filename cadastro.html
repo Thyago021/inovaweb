@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - InovaWeb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo"><a href="index.html"><span>Inova</span><b>Web</b></a>
+        </div>
+        <nav class="menu" id="menu">
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <!-- Cadastro -->
+    <main class="cadastro-container">
+        <h2 class="cadastro-titulo">Cadastro de Aluno</h2>
+        <div class="cadastro-box">
+            <form id="cadastroForm">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="curso">Curso:</label>
+                <select id="curso" name="curso" required>
+                    <option value="">Selecione...</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                </select>
+
+                <button type="submit" class="btn">Cadastrar</button>
+                <p id="mensagem"></p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <span>📧 contato@inovaweb.com</span>
+        <div class="social">
+            <a href="#" aria-label="Facebook">🌐</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+        </div>
+        <p>&copy; 2025 InovaWeb - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InovaWeb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="#"><span>Inova</span><b>Web</b></a>
+    </div>
+
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="#">Cursos</a></li>
+        <li><a href="#">Planos</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li class="dropdown">
+          <a href="#" id="dropdown-toggle">Menu ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="cadastro.html">Área do Aluno</a></li>
+            <li><a href="#">Cursos</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="auth">
+      <a href="cadastro.html" class="btn">Cadastrar-se</a>
+      <a href="#" class="btn">Entrar</a>
+    </div>
+
+    <!-- botão mobile deixei aqui, mas o JS mobile está comentado no script.js para não interferir -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <!-- CARROSSEL -->
+  <main>
+    <section class="carousel">
+      <button class="arrow left" id="prev" aria-label="Anterior">&#10094;</button>
+
+      <div class="cards" id="cards">
+        <article class="card">
+          <img src="conheça nossos cursos.png" alt="Cursos online">
+          <p><b>Conheça nossos cursos online</b></p>
+        </article>
+        <article class="card">
+          <img src="aprenda no seu ritmo.png" alt="Aprenda no seu ritmo com a InovaWeb">
+          <p>Aprenda no seu ritmo com a <b>InovaWeb</b></p>
+        </article>
+        <article class="card">
+          <img src="trabalhe com o que vc ama.png" alt="Trabalhe com o que você ama">
+          <p><b>Trabalhe com o que você ama</b></p>
+        </article>
+      </div>
+
+      <button class="arrow right" id="next" aria-label="Próximo">&#10095;</button>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>📧 contato@inovaweb.com</span>
+    <div class="social">
+      <a href="#" aria-label="Facebook">🌐</a>
+      <a href="#" aria-label="Instagram">📸</a>
+      <a href="#" aria-label="LinkedIn">💼</a>
+    </div>
+    <p>&copy; 2025 InovaWeb - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
